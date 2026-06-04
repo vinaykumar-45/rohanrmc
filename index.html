@@ -1,0 +1,1123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rohan RMC - Premium Ready Mix Concrete & Building Materials</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800;900&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+  :root {
+    --orange: #F5A623;
+    --orange-dark: #e09400;
+    --navy: #1A2540;
+    --navy-light: #243255;
+    --white: #ffffff;
+    --gray: #f5f5f5;
+    --text: #333333;
+    --text-light: #666666;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Barlow', sans-serif;
+    color: var(--text);
+    overflow-x: hidden;
+  }
+
+  /* ─── TOP BAR ─── */
+  .topbar {
+    background: var(--navy);
+    color: #ccc;
+    font-size: 13px;
+    padding: 8px 0;
+  }
+  .topbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .topbar a { color: #ccc; text-decoration: none; margin-right: 18px; }
+  .topbar a:hover { color: var(--orange); }
+  .topbar i { color: var(--orange); margin-right: 5px; }
+  .topbar-right { display: flex; align-items: center; gap: 5px; }
+
+  /* ─── NAVBAR ─── */
+  nav {
+    background: #fff;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+  }
+  .nav-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 0;
+  }
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+  }
+  .logo-icon {
+    width: 56px;
+    height: 56px;
+    background: var(--navy);
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    color: var(--orange);
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 900;
+    letter-spacing: -1px;
+    flex-direction: column;
+    line-height: 1;
+  }
+  .logo-text { line-height: 1.1; }
+  .logo-text .brand { font-family: 'Barlow Condensed', sans-serif; font-size: 22px; font-weight: 900; color: var(--navy); letter-spacing: 1px; }
+  .logo-text .brand span { color: var(--orange); }
+  .logo-text .tagline { font-size: 10px; color: #888; letter-spacing: 2px; text-transform: uppercase; }
+
+  .nav-links {
+    display: flex;
+    list-style: none;
+    gap: 6px;
+    align-items: center;
+  }
+  .nav-links a {
+    text-decoration: none;
+    color: var(--navy);
+    font-weight: 600;
+    font-size: 14px;
+    padding: 8px 12px;
+    border-radius: 4px;
+    transition: color 0.2s;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+  .nav-links a:hover, .nav-links a.active { color: var(--orange); }
+  .nav-links .btn-nav {
+    background: var(--orange);
+    color: #fff !important;
+    padding: 10px 20px;
+    border-radius: 4px;
+    transition: background 0.2s !important;
+  }
+  .nav-links .btn-nav:hover { background: var(--orange-dark) !important; }
+
+  .hamburger {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+    gap: 5px;
+    padding: 5px;
+  }
+  .hamburger span {
+    width: 26px; height: 3px;
+    background: var(--navy);
+    border-radius: 2px;
+    transition: 0.3s;
+  }
+
+  /* ─── CONTAINER ─── */
+  .container { max-width: 1140px; margin: 0 auto; padding: 0 20px; }
+
+  /* ─── HERO ─── */
+  .hero {
+    background: linear-gradient(135deg, #f8f9ff 0%, #eef1f9 100%);
+    padding: 60px 0 0;
+    overflow: hidden;
+    position: relative;
+    min-height: 580px;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    right: 0; top: 0;
+    width: 55%;
+    height: 100%;
+    background: linear-gradient(135deg, #1a2540 0%, #243255 100%);
+    clip-path: polygon(12% 0, 100% 0, 100% 100%, 0 100%);
+  }
+  .hero .container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 40px;
+    position: relative;
+    z-index: 2;
+  }
+  .hero-content { padding-bottom: 60px; }
+  .hero-badge {
+    display: inline-block;
+    background: var(--orange);
+    color: #fff;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    padding: 6px 14px;
+    border-radius: 3px;
+    margin-bottom: 16px;
+  }
+  .hero h1 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 52px;
+    font-weight: 900;
+    line-height: 1.05;
+    color: var(--navy);
+    text-transform: uppercase;
+    margin-bottom: 16px;
+  }
+  .hero h1 span { color: var(--orange); }
+  .hero-sub {
+    font-size: 14px;
+    color: var(--text-light);
+    margin-bottom: 24px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .hero-sub span { display: flex; align-items: center; gap: 4px; }
+  .hero-sub i { color: var(--orange); font-size: 8px; }
+
+  .hero-features {
+    display: flex;
+    gap: 24px;
+    margin-bottom: 28px;
+    flex-wrap: wrap;
+  }
+  .hero-feat {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--navy);
+  }
+  .hero-feat i { color: var(--orange); font-size: 18px; }
+
+  .hero-btns {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .btn-primary {
+    background: var(--orange);
+    color: #fff;
+    border: none;
+    padding: 14px 24px;
+    font-size: 14px;
+    font-weight: 700;
+    border-radius: 4px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: background 0.2s, transform 0.1s;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+  .btn-primary:hover { background: var(--orange-dark); transform: translateY(-1px); }
+  .btn-secondary {
+    background: var(--navy);
+    color: #fff;
+    border: none;
+    padding: 14px 24px;
+    font-size: 14px;
+    font-weight: 700;
+    border-radius: 4px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: background 0.2s;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+  .btn-secondary:hover { background: var(--navy-light); }
+  .btn-whatsapp {
+    background: #25D366;
+    color: #fff;
+    border: none;
+    padding: 14px 20px;
+    font-size: 14px;
+    font-weight: 700;
+    border-radius: 4px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: background 0.2s;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+  .btn-whatsapp:hover { background: #1ebe5d; }
+
+  .hero-image {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    padding-top: 20px;
+  }
+  .hero-truck-img {
+    width: 100%;
+    max-width: 520px;
+    filter: drop-shadow(0 20px 40px rgba(0,0,0,0.4));
+    animation: floatUp 3s ease-in-out infinite alternate;
+  }
+  @keyframes floatUp {
+    from { transform: translateY(0); }
+    to { transform: translateY(-10px); }
+  }
+
+  /* ─── ABOUT ─── */
+  .about { padding: 80px 0; background: #fff; }
+  .about .container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+  }
+  .about-img-wrap {
+    position: relative;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.12);
+  }
+  .about-img-wrap img { width: 100%; display: block; }
+  .about-img-badge {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    background: var(--orange);
+    color: #fff;
+    padding: 14px 20px;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: 700;
+  }
+  .about-img-badge .num { font-size: 28px; font-family: 'Barlow Condensed', sans-serif; font-weight: 900; }
+  .about-img-badge .lbl { font-size: 11px; text-transform: uppercase; letter-spacing: 1px; }
+
+  .section-label {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--orange);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+  }
+  .section-title {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 38px;
+    font-weight: 900;
+    color: var(--navy);
+    text-transform: uppercase;
+    line-height: 1.1;
+    margin-bottom: 16px;
+  }
+  .section-title span { color: var(--orange); }
+  .section-desc { color: var(--text-light); line-height: 1.7; margin-bottom: 12px; }
+
+  /* ─── SERVICES ─── */
+  .services { padding: 80px 0; background: var(--gray); }
+  .section-head { text-align: center; margin-bottom: 48px; }
+  .section-underline {
+    width: 50px; height: 3px;
+    background: var(--orange);
+    margin: 12px auto 0;
+    border-radius: 2px;
+  }
+
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+  }
+  .service-card {
+    background: #fff;
+    border-radius: 8px;
+    padding: 32px 24px;
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+    transition: transform 0.2s, box-shadow 0.2s;
+    border-bottom: 3px solid transparent;
+  }
+  .service-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 40px rgba(0,0,0,0.12);
+    border-bottom-color: var(--orange);
+  }
+  .service-icon {
+    width: 70px; height: 70px;
+    background: var(--navy);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    font-size: 28px;
+    color: var(--orange);
+    transition: background 0.2s;
+  }
+  .service-card:hover .service-icon { background: var(--orange); color: #fff; }
+  .service-card h3 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 18px;
+    font-weight: 800;
+    color: var(--navy);
+    text-transform: uppercase;
+    margin-bottom: 12px;
+    letter-spacing: 0.5px;
+  }
+  .service-card p, .service-card ul {
+    font-size: 14px;
+    color: var(--text-light);
+    line-height: 1.7;
+    text-align: left;
+  }
+  .service-card ul { padding-left: 16px; }
+
+  /* ─── STATS ─── */
+  .stats {
+    background: var(--navy);
+    padding: 50px 0;
+  }
+  .stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0;
+  }
+  .stat-item {
+    text-align: center;
+    padding: 20px;
+    border-right: 1px solid rgba(255,255,255,0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+  }
+  .stat-item:last-child { border-right: none; }
+  .stat-icon { font-size: 32px; color: var(--orange); margin-bottom: 4px; }
+  .stat-num {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 48px;
+    font-weight: 900;
+    color: #fff;
+    line-height: 1;
+  }
+  .stat-lbl { font-size: 13px; color: #aaa; font-weight: 500; text-transform: uppercase; letter-spacing: 1px; }
+
+  /* ─── AREAS ─── */
+  .areas { padding: 80px 0; background: #fff; }
+  .areas-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 16px;
+    margin-top: 48px;
+  }
+  .area-card {
+    background: var(--gray);
+    border-radius: 8px;
+    padding: 24px 12px;
+    text-align: center;
+    transition: background 0.2s, transform 0.2s;
+    cursor: default;
+  }
+  .area-card:hover { background: var(--orange); transform: translateY(-4px); }
+  .area-card:hover i, .area-card:hover span { color: #fff; }
+  .area-card i { font-size: 24px; color: var(--orange); display: block; margin-bottom: 8px; }
+  .area-card span { font-weight: 700; font-size: 13px; color: var(--navy); text-transform: uppercase; letter-spacing: 0.5px; }
+
+  /* ─── WHY CHOOSE ─── */
+  .why { padding: 80px 0; background: var(--gray); }
+  .why .container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+  }
+  .why-list { display: flex; flex-direction: column; gap: 20px; }
+  .why-item {
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.05);
+  }
+  .why-icon {
+    width: 50px; height: 50px;
+    background: var(--orange);
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 20px;
+    flex-shrink: 0;
+  }
+  .why-item h4 { font-weight: 700; color: var(--navy); margin-bottom: 4px; font-size: 15px; }
+  .why-item p { font-size: 13px; color: var(--text-light); line-height: 1.6; }
+
+  /* ─── CONTACT ─── */
+  .contact { padding: 80px 0; background: var(--navy); }
+  .contact .container {
+    display: grid;
+    grid-template-columns: 1fr 1.4fr;
+    gap: 60px;
+    align-items: start;
+  }
+  .contact-info .section-title { color: #fff; }
+  .contact-info .section-label { color: var(--orange); }
+  .contact-detail {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 20px;
+    color: #ccc;
+    font-size: 14px;
+  }
+  .contact-detail i {
+    width: 40px; height: 40px;
+    background: rgba(245,166,35,0.15);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--orange);
+    font-size: 16px;
+    flex-shrink: 0;
+  }
+  .contact-detail a { color: #ccc; text-decoration: none; }
+  .contact-detail a:hover { color: var(--orange); }
+
+  .contact-form {
+    background: #fff;
+    border-radius: 12px;
+    padding: 40px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+  }
+  .contact-form h3 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 24px;
+    font-weight: 800;
+    color: var(--navy);
+    text-transform: uppercase;
+    margin-bottom: 24px;
+  }
+  .form-group { margin-bottom: 16px; }
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .form-group input,
+  .form-group textarea,
+  .form-group select {
+    width: 100%;
+    padding: 12px 16px;
+    border: 1.5px solid #e0e0e0;
+    border-radius: 6px;
+    font-size: 14px;
+    font-family: 'Barlow', sans-serif;
+    color: var(--text);
+    transition: border-color 0.2s;
+    outline: none;
+  }
+  .form-group input:focus,
+  .form-group textarea:focus { border-color: var(--orange); }
+  .form-group textarea { height: 110px; resize: vertical; }
+  .form-group input::placeholder,
+  .form-group textarea::placeholder { color: #aaa; }
+
+  .btn-submit {
+    width: 100%;
+    background: var(--orange);
+    color: #fff;
+    border: none;
+    padding: 15px;
+    font-size: 15px;
+    font-weight: 700;
+    border-radius: 6px;
+    cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: background 0.2s;
+    font-family: 'Barlow', sans-serif;
+  }
+  .btn-submit:hover { background: var(--orange-dark); }
+  .form-success {
+    display: none;
+    background: #e8f8ee;
+    color: #2e7d32;
+    padding: 16px;
+    border-radius: 6px;
+    text-align: center;
+    font-weight: 600;
+    margin-top: 12px;
+  }
+  .form-error {
+    display: none;
+    background: #ffeaea;
+    color: #c62828;
+    padding: 16px;
+    border-radius: 6px;
+    text-align: center;
+    font-weight: 600;
+    margin-top: 12px;
+  }
+
+  /* ─── FOOTER ─── */
+  footer {
+    background: #111827;
+    color: #888;
+    text-align: center;
+    padding: 20px;
+    font-size: 13px;
+  }
+  footer span { color: var(--orange); }
+
+  /* ─── WHATSAPP FLOAT ─── */
+  .wa-float {
+    position: fixed;
+    bottom: 28px;
+    right: 28px;
+    background: #25D366;
+    color: #fff;
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    text-decoration: none;
+    box-shadow: 0 4px 20px rgba(37,211,102,0.5);
+    z-index: 9999;
+    transition: transform 0.2s;
+    animation: pulse 2s infinite;
+  }
+  .wa-float:hover { transform: scale(1.1); }
+  @keyframes pulse {
+    0%, 100% { box-shadow: 0 4px 20px rgba(37,211,102,0.5); }
+    50% { box-shadow: 0 4px 30px rgba(37,211,102,0.8); }
+  }
+
+  /* ─── MOBILE NAV ─── */
+  .mobile-menu {
+    display: none;
+    flex-direction: column;
+    background: #fff;
+    border-top: 2px solid var(--orange);
+    padding: 16px 20px;
+    gap: 4px;
+  }
+  .mobile-menu a {
+    color: var(--navy);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 15px;
+    padding: 10px 0;
+    border-bottom: 1px solid #f0f0f0;
+    text-transform: uppercase;
+  }
+  .mobile-menu a:hover { color: var(--orange); }
+  .mobile-menu.open { display: flex; }
+
+  /* ─── RESPONSIVE ─── */
+  @media (max-width: 900px) {
+    .nav-links { display: none; }
+    .hamburger { display: flex; }
+    .hero .container { grid-template-columns: 1fr; }
+    .hero::before { width: 100%; clip-path: none; opacity: 0.05; }
+    .hero h1 { font-size: 38px; }
+    .hero-content { padding-bottom: 0; }
+    .hero-image { padding: 20px 0; }
+    .about .container { grid-template-columns: 1fr; }
+    .services-grid { grid-template-columns: 1fr 1fr; }
+    .stats-grid { grid-template-columns: 1fr 1fr; }
+    .areas-grid { grid-template-columns: repeat(3, 1fr); }
+    .why .container { grid-template-columns: 1fr; }
+    .contact .container { grid-template-columns: 1fr; }
+    .topbar .container { justify-content: center; text-align: center; }
+  }
+  @media (max-width: 560px) {
+    .services-grid { grid-template-columns: 1fr; }
+    .areas-grid { grid-template-columns: repeat(2, 1fr); }
+    .form-row { grid-template-columns: 1fr; }
+    .hero-btns { flex-direction: column; }
+    .contact-form { padding: 24px; }
+    .stat-num { font-size: 36px; }
+  }
+
+  /* ─── ANIMATIONS ─── */
+  .fade-in {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+  }
+  .fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+</style>
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  <div class="container">
+    <div>
+      <a href="tel:9992083489"><i class="fas fa-phone"></i>9992083489</a>
+      <a href="tel:9728090454"><i class="fas fa-phone"></i>9728090454</a>
+      <a href="mailto:rohanlamba2003@gmail.com"><i class="fas fa-envelope"></i>rohanlamba2003@gmail.com</a>
+    </div>
+    <div class="topbar-right">
+      <i class="fas fa-map-marker-alt"></i>
+      Manesar, Gurgaon, Faridabad, Sohna, Nuh, Palwal
+    </div>
+  </div>
+</div>
+
+<!-- NAVBAR -->
+<nav>
+  <div class="container">
+    <div class="nav-inner">
+      <a href="#home" class="logo">
+        <div class="logo-icon">R<br>RMC</div>
+        <div class="logo-text">
+          <div class="brand">ROHAN <span>RMC</span></div>
+          <div class="tagline">We Build Dreams</div>
+        </div>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#materials">Materials</a></li>
+        <li><a href="#why">Why Choose Us</a></li>
+        <li><a href="#contact">Contact Us</a></li>
+        <li><a href="#contact" class="btn-nav"><i class="fas fa-phone-alt"></i> Get In Touch</a></li>
+      </ul>
+      <div class="hamburger" onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#home" onclick="toggleMenu()">Home</a>
+    <a href="#about" onclick="toggleMenu()">About Us</a>
+    <a href="#services" onclick="toggleMenu()">Services</a>
+    <a href="#materials" onclick="toggleMenu()">Materials</a>
+    <a href="#why" onclick="toggleMenu()">Why Choose Us</a>
+    <a href="#contact" onclick="toggleMenu()">Contact Us</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-badge">Haryana's Trusted Supplier</div>
+      <h1>Premium Ready Mix<br>Concrete &<br><span>Building Materials</span><br>Supplier</h1>
+      <div class="hero-sub">
+        <span><i class="fas fa-circle"></i> Manesar</span>
+        <span><i class="fas fa-circle"></i> Gurgaon</span>
+        <span><i class="fas fa-circle"></i> Faridabad</span>
+        <span><i class="fas fa-circle"></i> Sohna</span>
+        <span><i class="fas fa-circle"></i> Nuh</span>
+        <span><i class="fas fa-circle"></i> Palwal</span>
+      </div>
+      <div class="hero-features">
+        <div class="hero-feat"><i class="fas fa-truck-fast"></i> Fast Delivery</div>
+        <div class="hero-feat"><i class="fas fa-shield-halved"></i> Premium Quality</div>
+        <div class="hero-feat"><i class="fas fa-users"></i> Trusted Service</div>
+      </div>
+      <div class="hero-btns">
+        <a href="tel:9992083489" class="btn-primary"><i class="fas fa-phone"></i> 9992083489</a>
+        <a href="tel:9728090454" class="btn-secondary"><i class="fas fa-phone"></i> 9728090454</a>
+        <a href="https://wa.me/919992083489?text=Hello%2C%20I%20am%20interested%20in%20Ready%20Mix%20Concrete" target="_blank" class="btn-whatsapp"><i class="fab fa-whatsapp"></i> Chat on WhatsApp</a>
+      </div>
+    </div>
+    <div class="hero-image">
+      <!-- Truck SVG placeholder (replace with actual truck image) -->
+      <svg class="hero-truck-img" viewBox="0 0 600 350" xmlns="http://www.w3.org/2000/svg">
+        <!-- Concrete Plant -->
+        <rect x="60" y="60" width="30" height="180" fill="#F5A623" rx="4"/>
+        <rect x="100" y="40" width="30" height="200" fill="#e09400" rx="4"/>
+        <rect x="140" y="70" width="25" height="170" fill="#F5A623" rx="4"/>
+        <ellipse cx="75" cy="60" rx="20" ry="12" fill="#1A2540"/>
+        <ellipse cx="115" cy="40" rx="20" ry="12" fill="#1A2540"/>
+        <ellipse cx="153" cy="70" rx="18" ry="10" fill="#1A2540"/>
+        <rect x="50" y="240" width="140" height="8" fill="#1A2540" rx="3"/>
+        <!-- Concrete Mixer Truck -->
+        <rect x="230" y="200" width="280" height="80" fill="#1A2540" rx="8"/>
+        <rect x="430" y="170" width="80" height="110" fill="#243255" rx="6"/>
+        <!-- Drum -->
+        <ellipse cx="310" cy="210" rx="80" ry="50" fill="#F5A623"/>
+        <ellipse cx="310" cy="210" rx="70" ry="42" fill="#e09400"/>
+        <rect x="232" y="170" width="155" height="12" fill="#F5A623" rx="3"/>
+        <!-- Spiral -->
+        <path d="M250 200 Q310 160 370 200 Q310 240 250 200" fill="none" stroke="#1A2540" stroke-width="4"/>
+        <path d="M265 215 Q310 185 355 215" fill="none" stroke="#1A2540" stroke-width="3"/>
+        <!-- Cab -->
+        <rect x="440" y="175" width="68" height="60" fill="#1A2540" rx="4"/>
+        <rect x="448" y="182" width="50" height="35" fill="#87CEEB" rx="3" opacity="0.7"/>
+        <!-- Wheels -->
+        <circle cx="270" cy="285" r="30" fill="#333"/>
+        <circle cx="270" cy="285" r="18" fill="#666"/>
+        <circle cx="270" cy="285" r="8" fill="#F5A623"/>
+        <circle cx="360" cy="285" r="30" fill="#333"/>
+        <circle cx="360" cy="285" r="18" fill="#666"/>
+        <circle cx="360" cy="285" r="8" fill="#F5A623"/>
+        <circle cx="460" cy="285" r="30" fill="#333"/>
+        <circle cx="460" cy="285" r="18" fill="#666"/>
+        <circle cx="460" cy="285" r="8" fill="#F5A623"/>
+        <!-- Ground -->
+        <rect x="0" y="315" width="600" height="35" fill="rgba(255,255,255,0.05)" rx="4"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="container">
+    <div class="about-img-wrap fade-in">
+      <svg viewBox="0 0 500 340" xmlns="http://www.w3.org/2000/svg" style="width:100%;display:block;background:#eef1f9;">
+        <!-- Plant background -->
+        <rect width="500" height="340" fill="#d0d8e8"/>
+        <rect x="30" y="40" width="40" height="240" fill="#F5A623" rx="5"/>
+        <rect x="80" y="20" width="40" height="260" fill="#e09400" rx="5"/>
+        <rect x="130" y="60" width="35" height="220" fill="#F5A623" rx="5"/>
+        <ellipse cx="50" cy="40" rx="28" ry="16" fill="#1A2540"/>
+        <ellipse cx="100" cy="20" rx="28" ry="16" fill="#1A2540"/>
+        <ellipse cx="148" cy="60" rx="24" ry="14" fill="#1A2540"/>
+        <rect x="20" y="280" width="200" height="10" fill="#1A2540" rx="3"/>
+        <!-- Truck -->
+        <rect x="200" y="220" width="250" height="70" fill="#1A2540" rx="6"/>
+        <ellipse cx="290" cy="230" rx="70" ry="42" fill="#F5A623"/>
+        <ellipse cx="290" cy="230" rx="60" ry="35" fill="#e09400"/>
+        <rect x="380" y="200" width="70" height="90" fill="#243255" rx="5"/>
+        <rect x="386" y="207" width="55" height="38" fill="#87CEEB" rx="3" opacity="0.6"/>
+        <circle cx="240" cy="295" r="22" fill="#333"/><circle cx="240" cy="295" r="12" fill="#555"/><circle cx="240" cy="295" r="5" fill="#F5A623"/>
+        <circle cx="320" cy="295" r="22" fill="#333"/><circle cx="320" cy="295" r="12" fill="#555"/><circle cx="320" cy="295" r="5" fill="#F5A623"/>
+        <circle cx="410" cy="295" r="22" fill="#333"/><circle cx="410" cy="295" r="12" fill="#555"/><circle cx="410" cy="295" r="5" fill="#F5A623"/>
+        <!-- Sky -->
+        <rect x="0" y="0" width="500" height="40" fill="#b8c4d8"/>
+        <rect x="0" y="316" width="500" height="24" fill="#c0c8d6"/>
+      </svg>
+      <div class="about-img-badge">
+        <div class="num">10+</div>
+        <div class="lbl">Years Experience</div>
+      </div>
+    </div>
+    <div class="fade-in">
+      <div class="section-label">About Us</div>
+      <div class="section-title">ROHAN <span>RMC</span></div>
+      <p class="section-desc">Rohan RMC is a trusted supplier of Ready Mix Concrete and construction materials in Haryana. We provide high-quality materials for residential, commercial, and industrial projects with reliable delivery and professional service.</p>
+      <p class="section-desc">We believe in quality, strength, and timely service for every project. Our fleet of modern mixer trucks ensures your construction site receives fresh concrete exactly when needed.</p>
+      <a href="#contact" class="btn-primary" style="margin-top:8px">Know More About Us</a>
+    </div>
+  </div>
+</section>
+<section class="services" id="services">
+  <div class="container">
+    <div class="section-head fade-in">
+      <div class="section-label">Our Services</div>
+      <div class="section-title">WHAT WE <span>OFFER</span></div>
+      <div class="section-underline"></div>
+    </div>
+    <div class="services-grid">
+      <div class="service-card fade-in">
+        <div class="service-icon"><i class="fas fa-industry"></i></div>
+        <h3>Ready Mix Concrete</h3>
+        <p>High-strength and durable Ready Mix Concrete for all types of construction projects.</p>
+      </div>
+      <div class="service-card fade-in" id="materials">
+        <div class="service-icon"><i class="fas fa-bricks"></i></div>
+        <h3>Building Materials</h3>
+        <ul>
+          <li>Bricks</li>
+          <li>Sand</li>
+          <li>Stone Crusher</li>
+          <li>Aggregate</li>
+          <li>Construction Raw Materials</li>
+        </ul>
+      </div>
+      <div class="service-card fade-in">
+        <div class="service-icon"><i class="fas fa-truck"></i></div>
+        <h3>Site Delivery</h3>
+        <p>Fast and reliable delivery of RMC and building materials to your construction site on time.</p>
+      </div>
+      <div class="service-card fade-in">
+        <div class="service-icon"><i class="fas fa-certificate"></i></div>
+        <h3>Quality Assurance</h3>
+        <p>We ensure premium quality materials that give strength and durability to your construction.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="stats">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat-item fade-in">
+        <div class="stat-icon"><i class="fas fa-building"></i></div>
+        <div class="stat-num" data-target="100">0</div>
+        <div class="stat-lbl">Projects Completed</div>
+      </div>
+      <div class="stat-item fade-in">
+        <div class="stat-icon"><i class="fas fa-users"></i></div>
+        <div class="stat-num" data-target="500">0</div>
+        <div class="stat-lbl">Happy Clients</div>
+      </div>
+      <div class="stat-item fade-in">
+        <div class="stat-icon"><i class="fas fa-truck"></i></div>
+        <div class="stat-num" data-target="20">0</div>
+        <div class="stat-lbl">Vehicles & Machinery</div>
+      </div>
+      <div class="stat-item fade-in">
+        <div class="stat-icon"><i class="fas fa-shield-halved"></i></div>
+        <div class="stat-num" data-target="100">0</div>
+        <div class="stat-lbl">Quality Assured %</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AREAS -->
+<section class="areas">
+  <div class="container">
+    <div class="section-head fade-in">
+      <div class="section-label">Areas We Serve</div>
+      <div class="section-title">SERVING ACROSS <span>HARYANA</span></div>
+      <div class="section-underline"></div>
+    </div>
+    <div class="areas-grid">
+      <div class="area-card fade-in"><i class="fas fa-map-marker-alt"></i><span>Manesar</span></div>
+      <div class="area-card fade-in"><i class="fas fa-map-marker-alt"></i><span>Gurgaon</span></div>
+      <div class="area-card fade-in"><i class="fas fa-map-marker-alt"></i><span>Faridabad</span></div>
+      <div class="area-card fade-in"><i class="fas fa-map-marker-alt"></i><span>Sohna</span></div>
+      <div class="area-card fade-in"><i class="fas fa-map-marker-alt"></i><span>Nuh</span></div>
+      <div class="area-card fade-in"><i class="fas fa-map-marker-alt"></i><span>Palwal</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section class="why" id="why">
+  <div class="container">
+    <div class="fade-in">
+      <div class="section-label">Why Choose Us</div>
+      <div class="section-title">WHY <span>ROHAN RMC</span></div>
+      <p class="section-desc" style="max-width:400px">We are committed to delivering the highest quality concrete and building materials with exceptional service across Haryana.</p>
+    </div>
+    <div class="why-list">
+      <div class="why-item fade-in">
+        <div class="why-icon"><i class="fas fa-clock"></i></div>
+        <div>
+          <h4>On-Time Delivery</h4>
+          <p>Our efficient logistics ensure your concrete arrives exactly when your project needs it — no delays, no excuses.</p>
+        </div>
+      </div>
+      <div class="why-item fade-in">
+        <div class="why-icon"><i class="fas fa-flask"></i></div>
+        <div>
+          <h4>Quality Tested Materials</h4>
+          <p>Every batch of concrete and every building material is quality-checked before dispatch to your site.</p>
+        </div>
+      </div>
+      <div class="why-item fade-in">
+        <div class="why-icon"><i class="fas fa-headset"></i></div>
+        <div>
+          <h4>24/7 Customer Support</h4>
+          <p>Our team is always available to answer your queries and manage your orders around the clock.</p>
+        </div>
+      </div>
+      <div class="why-item fade-in">
+        <div class="why-icon"><i class="fas fa-tag"></i></div>
+        <div>
+          <h4>Competitive Pricing</h4>
+          <p>Best quality at the most competitive prices in the region — no hidden costs, transparent billing.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="contact-info fade-in">
+      <div class="section-label">Contact Us</div>
+      <div class="section-title">ROHAN <span>RMC</span></div>
+      <div class="contact-detail"><i class="fas fa-phone"></i><div><a href="tel:9992083489">9992083489</a><br><a href="tel:9728090454">9728090454</a></div></div>
+      <div class="contact-detail"><i class="fas fa-envelope"></i><a href="mailto:rohanlamba2003@gmail.com">rohanlamba2003@gmail.com</a></div>
+      <div class="contact-detail"><i class="fas fa-map-marker-alt"></i><span>Manesar, Gurgaon, Faridabad,<br>Sohna, Nuh, Palwal</span></div>
+      <a href="https://wa.me/919992083489?text=Hello%2C%20I%20am%20interested%20in%20your%20services" target="_blank" class="btn-whatsapp" style="margin-top:24px;display:inline-flex">
+        <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+      </a>
+    </div>
+
+    <div class="contact-form fade-in">
+      <h3>Send Us a Message</h3>
+      <!-- 
+        ★ FORMSPREE SETUP (FREE):
+        1. Go to https://formspree.io and sign up (free)
+        2. Create a new form → copy your Form ID
+        3. Replace "YOUR_FORM_ID" below with your actual ID
+        e.g. action="https://formspree.io/f/xpwzabcd"
+      -->
+      <form id="contactForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+        <div class="form-row">
+          <div class="form-group">
+            <input type="text" name="name" placeholder="Your Name" required>
+          </div>
+          <div class="form-group">
+            <input type="tel" name="phone" placeholder="Phone Number" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <input type="text" name="location" placeholder="Your Location / Project Site">
+        </div>
+        <div class="form-group">
+          <select name="service">
+            <option value="">Select Service</option>
+            <option>Ready Mix Concrete</option>
+            <option>Bricks</option>
+            <option>Sand</option>
+            <option>Stone Crusher / Aggregate</option>
+            <option>Other Building Materials</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <textarea name="message" placeholder="Your Message / Requirement"></textarea>
+        </div>
+        <input type="hidden" name="_subject" value="New Inquiry - Rohan RMC Website">
+        <button type="submit" class="btn-submit" id="submitBtn">
+          <i class="fas fa-paper-plane"></i> Send Message
+        </button>
+        <div class="form-success" id="formSuccess">✅ Message sent! We'll contact you soon.</div>
+        <div class="form-error" id="formError">❌ Something went wrong. Please call us directly.</div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2024 <span>Rohan RMC</span>. All Rights Reserved. | Designed with ❤️ for quality construction</p>
+</footer>
+
+<!-- WHATSAPP FLOAT -->
+<a href="https://wa.me/919992083489?text=Hello%2C%20I%20am%20interested%20in%20Ready%20Mix%20Concrete" target="_blank" class="wa-float" title="Chat on WhatsApp">
+  <i class="fab fa-whatsapp"></i>
+</a>
+
+<script>
+  // ── Mobile Menu
+  function toggleMenu() {
+    document.getElementById('mobileMenu').classList.toggle('open');
+  }
+
+  // ── Active nav link on scroll
+  const sections = document.querySelectorAll('section[id]');
+  const navLinks = document.querySelectorAll('.nav-links a');
+  window.addEventListener('scroll', () => {
+    let current = '';
+    sections.forEach(s => {
+      if (window.scrollY >= s.offsetTop - 100) current = s.id;
+    });
+    navLinks.forEach(a => {
+      a.classList.remove('active');
+      if (a.getAttribute('href') === '#' + current) a.classList.add('active');
+    });
+  });
+
+  // ── Fade-in on scroll
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add('visible'); }
+    });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+  // ── Counter animation
+  function animateCounters() {
+    document.querySelectorAll('.stat-num[data-target]').forEach(el => {
+      const target = +el.dataset.target;
+      const suffix = el.closest('.stat-item').querySelector('.stat-lbl').textContent.includes('%') ? '%' : '+';
+      let current = 0;
+      const step = Math.ceil(target / 60);
+      const timer = setInterval(() => {
+        current = Math.min(current + step, target);
+        el.textContent = current + suffix;
+        if (current >= target) clearInterval(timer);
+      }, 25);
+    });
+  }
+  const statsObserver = new IntersectionObserver((entries) => {
+    if (entries[0].isIntersecting) { animateCounters(); statsObserver.disconnect(); }
+  }, { threshold: 0.3 });
+  statsObserver.observe(document.querySelector('.stats'));
+
+  // ── Contact Form (Formspree)
+  const form = document.getElementById('contactForm');
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const btn = document.getElementById('submitBtn');
+    const success = document.getElementById('formSuccess');
+    const error = document.getElementById('formError');
+    btn.textContent = 'Sending...';
+    btn.disabled = true;
+    success.style.display = 'none';
+    error.style.display = 'none';
+
+    if (form.action.includes('YOUR_FORM_ID')) {
+      // Demo mode — show WhatsApp fallback
+      const name = form.querySelector('[name="name"]').value;
+      const phone = form.querySelector('[name="phone"]').value;
+      const msg = form.querySelector('[name="message"]').value;
+      const waText = encodeURIComponent(`Hello Rohan RMC,\nName: ${name}\nPhone: ${phone}\nMessage: ${msg}`);
+      window.open(`https://wa.me/919992083489?text=${waText}`, '_blank');
+      success.style.display = 'block';
+      success.textContent = '✅ Redirected to WhatsApp! (Set up Formspree for email delivery)';
+      btn.textContent = '✓ Message Sent';
+      return;
+    }
+
+    try {
+      const res = await fetch(form.action, {
+        method: 'POST',
+        body: new FormData(form),
+        headers: { 'Accept': 'application/json' }
+      });
+      if (res.ok) {
+        success.style.display = 'block';
+        form.reset();
+        btn.textContent = '✓ Message Sent!';
+      } else {
+        throw new Error();
+      }
+    } catch {
+      error.style.display = 'block';
+      btn.textContent = 'Send Message';
+      btn.disabled = false;
+    }
+  });
+</script>
+</body>
+</html>~
